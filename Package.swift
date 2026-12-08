@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ISMintegralAdapter",
-            url: "https://github.com/portolans/mintegral-ironsourceadapter-releases/releases/download/5.23.0/ISMintegralAdapter.xcframework.zip",
-            checksum: "e0a0800e29c3599fb198d4b4f69d77afc37ea899e1f63a850a6b864cdf3a82c2",
+            url: "https://github.com/portolans/mintegral-ironsourceadapter-releases/releases/download/5.24.0/ISMintegralAdapter.xcframework.zip",
+            checksum: "406fc9f636f80689034b82cc88fecfbaea4533e3ccda3c56269b4fd260dcbad9",
         ),
     ],
 )
